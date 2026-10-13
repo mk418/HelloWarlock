@@ -11,7 +11,7 @@ end
 -- Row one is single-target; row two is setup and area damage. Learned spells pack left per row.
 A.combat = {
     affliction = {
-        spell("Shoot", { special = "wand", petAttack = true }), spell("Immolate", { rule = "immolate", rankOne = true, petAttack = true }),
+        spell("Shoot", { special = "wand" }), spell("Immolate", { rule = "immolate", rankOne = true, petAttack = true }),
         spell("Corruption", { rule = "corruption", rankOne = true }), spell("Curse of Agony", { rule = "agony", rankOne = true }),
         spell("Shadow Bolt", { rule = "filler", rankOne = true }), spell("Drain Life", { rankOne = true }),
         spell("Drain Soul", { rule = "drain_soul", rankOne = true }), spell("Siphon Life", { talentOnly = true, rule = "siphon", rankOne = true }),
@@ -20,7 +20,7 @@ A.combat = {
         spell("Howl of Terror", { rankOne = true }), spell("Rain of Fire", { rankOne = true }), spell("Hellfire", { rankOne = true }),
     },
     demonology = {
-        spell("Shoot", { special = "wand", petAttack = true }), spell("Shadow Bolt", { rule = "filler", rankOne = true }),
+        spell("Shoot", { special = "wand" }), spell("Shadow Bolt", { rule = "filler", rankOne = true }),
         spell("Corruption", { rule = "corruption", rankOne = true }), spell("Curse of Agony", { rule = "agony", rankOne = true }),
         spell("Soul Fire", { rule = "opener", rankOne = true, shard = true }), spell("Drain Life", { rankOne = true }),
         spell("Drain Soul", { rule = "drain_soul", rankOne = true }), spell("Demonic Sacrifice", { talentOnly = true, rule = "cooldown" }),
@@ -29,7 +29,7 @@ A.combat = {
         spell("Hellfire", { rankOne = true }), spell("Inferno", { shard = true }),
     },
     destruction = {
-        spell("Shoot", { special = "wand", petAttack = true }), spell("Shadow Bolt", { rule = "filler", rankOne = true }),
+        spell("Shoot", { special = "wand" }), spell("Shadow Bolt", { rule = "filler", rankOne = true }),
         spell("Immolate", { rule = "immolate", rankOne = true, petAttack = true }), spell("Searing Pain", { rankOne = true }),
         spell("Shadowburn", { talentOnly = true, rule = "execute", rankOne = true, shard = true }),
         spell("Conflagrate", { talentOnly = true, rule = "conflagrate" }), spell("Soul Fire", { rule = "opener", rankOne = true, shard = true }),

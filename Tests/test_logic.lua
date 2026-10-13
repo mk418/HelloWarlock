@@ -92,8 +92,8 @@ expect(ns.Macros:For({ name = "Immolate", rankOne = true, petAttack = true }) ==
     "#showtooltip Immolate\n/petattack [harm,nodead]\n/cast [mod:ctrl] Immolate(Rank 1); Immolate",
     "Immolate should send the pet while preserving the Rank 1 shortcut")
 for _, mode in ipairs({ "affliction", "demonology", "destruction" }) do
-    expect(ns.Macros:For(ns.Abilities:List(mode)[1]) == "#showtooltip Shoot\n/petattack [harm,nodead]\n/cast Shoot",
-        "Shoot should send the pet in " .. mode)
+    expect(ns.Macros:For(ns.Abilities:List(mode)[1]) == "#showtooltip Shoot\n/cast Shoot",
+        "Shoot should not change the pet's target in " .. mode)
 end
 expect(ns.Macros:For({ name = "Demon Armor", target = "self" }) ==
     "#showtooltip Demon Armor\n/cast [@player] Demon Armor", "self buffs should target the player")
