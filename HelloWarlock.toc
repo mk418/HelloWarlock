@@ -3,9 +3,10 @@
 ## Notes: Lean, opinionated ability manager for Warlock
 ## Author: Drikk
 ## Version: 0.1.0
+## X-Curse-Project-ID: 1882943
 ## SavedVariables: HelloWarlockDB
 ## SavedVariablesPerCharacter: HelloWarlockCharDB
-## IconTexture: Interface\Icons\Spell_Shadow_RainOfFire
+## IconTexture: Interface\AddOns\HelloWarlock\Icon.png
 ## Category: Combat
 
 Core.lua

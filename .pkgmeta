@@ -7,6 +7,7 @@ ignore:
     - DESIGN.md
     - README.md
     - Tests
+    - HelloWarlock.png
 
 enable-nolib-creation: yes
 
