@@ -22,6 +22,5 @@ function M:For(ability)
         return available and ("#showtooltip " .. available.spell .. "\n/cast " .. available.spell) or ""
     end
     local prefix = "#showtooltip " .. ability.name .. "\n"
-    if ability.petAttack then prefix = prefix .. "/petattack [harm,nodead]\n" end
     return prefix .. castLine(ability)
 end
